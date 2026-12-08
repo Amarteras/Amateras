@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 💫 About Me:<br><br>I'm Ammar Irfan, a Bachelor of Information Technology (Hons.) graduate from Universiti Teknologi MARA (UiTM).<br><br>I'm interested in software engineering, mobile app development, web development, and database design, and I enjoy building practical projects that solve real-world problems.<br><br>I'm currently developing my technical portfolio and looking for opportunities to apply my skills in software and mobile application development.<br><br>Let's connect!
+I'm Ammar Irfan, a Bachelor of Information Technology (Hons.) graduate from Universiti Teknologi MARA (UiTM) with a background of Software Engineering (Testing) from German-Malaysian Institute (GMI).<br><br>I'm interested in software engineering, mobile app development, web development, and database design, and I enjoy building practical projects that solve real-world problems.<br><br>I'm currently developing my technical portfolio and looking for opportunities to apply my skills in software and mobile application development.<br><br>Let's connect!
 
 
 ## 🌐 Socials:
